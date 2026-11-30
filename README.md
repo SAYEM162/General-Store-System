@@ -282,7 +282,7 @@ The following screenshots are from the Bash source code in the VS Code editor. T
 ![Source code: items 1 to 5]![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-2.png?raw=true)
 ### 3. Source Code — Product Selection and Price Calculation (Items 6–10)
 
-![Source code: items 6 to 10] ![image alt](screenshots/source-code-3.png)
+![Source code: items 6 to 10] ![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-3.png?raw=true)
 
 ### 4. Updated Bill and Final Receipt — Source Code
 
