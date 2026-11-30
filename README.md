@@ -291,7 +291,7 @@ The following screenshots are from the Bash source code in the VS Code editor. T
 
 ### 5. Grocery Item List — Source Code
 
-![Source code: grocery item list](screenshots/grocery-item-list-code.png)
+![Source code: grocery item list]([screenshots/grocery-item-list-code.png](https://github.com/SAYEM162/General-Store-System/blob/41f71c991ce04a6bbee52d46f1dd3340a0de0af6/grocery-item-list-code.png))
 
 > **Screenshot note:** These uploaded images show the program code, including the menu and receipt logic. Add separate terminal screenshots of an actual run if your report requires proof of the displayed grocery list, quantity input, updated bill, and final receipt.
 
