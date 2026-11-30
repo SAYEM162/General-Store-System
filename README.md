@@ -1,4 +1,4 @@
-# 🛒 My General Store Management System Using Bash Shell Scripting
+# 🛒 My General Store System Using Bash Shell Scripting
 
 ![Bash](https://img.shields.io/badge/Language-Bash-green?logo=gnubash)
 ![Platform](https://img.shields.io/badge/Platform-UNIX%20%2F%20Linux-blue)
