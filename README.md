@@ -275,7 +275,7 @@ The following screenshots are from the Bash source code in the VS Code editor. T
 
 ### 1. Source Code — Main Program and Menu
 
-![Source code: main program and menu](screenshots/source-code-1.png)
+![Source code: main program and menu]![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-1.png?raw=true)
 
 ### 2. Source Code — Product Selection and Price Calculation (Items 1–5)
 
