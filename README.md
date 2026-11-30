@@ -286,7 +286,7 @@ The following screenshots are from the Bash source code in the VS Code editor. T
 
 ### 4. Updated Bill and Final Receipt — Source Code
 
-![Source code: updated bill and final receipt logic]![image alt](screenshots/source-code-4.png)
+![Source code: updated bill and final receipt logic]![image alt]([screenshots/source-code-4.png](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-4.png?raw=true)
 
 ### 5. Grocery Item List — Source Code
 
