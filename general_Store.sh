@@ -1,5 +1,5 @@
 echo ">>>>>>>>>>> Welcome to My General Store <<<<<<<<<<<"
-echo " "B
+echo " "
 total=0
 receipt=""
 choice=1
