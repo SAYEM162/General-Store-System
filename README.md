@@ -1,9 +1,5 @@
 # 🛒 My General Store Billing System Using Bash Shell Scripting
 
-![Bash](https://img.shields.io/badge/Language-Bash-green?logo=gnubash)
-![Platform](https://img.shields.io/badge/Platform-UNIX%20%2F%20Linux-blue)
-![Project](https://img.shields.io/badge/Project-UNIX%20Shell%20Scripting-orange)
-![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ## 📌 Project Overview
 
@@ -99,13 +95,13 @@ Enter `0` to finish shopping and display the final bill.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/SAYEM162/General-Store-System.git
 ```
 
 ### 2. Open the project directory
 
 ```bash
-cd YOUR-REPOSITORY
+cd General-Store-System
 ```
 
 ### 3. Run the Bash script
@@ -166,70 +162,70 @@ do
     then
         echo "How many kg of Rice do you want?"
         read q
-        price=$(expr "$q" \* 70)
+        price=$((q * 70))
         name="Rice x $q kg"
 
     elif ((choice == 2))
     then
         echo "How many litres of Soyabean Oil do you want?"
         read q
-        price=$(expr "$q" \* 180)
+        price=$((q * 180))
         name="Soyabean Oil x $q litre"
 
     elif ((choice == 3))
     then
         echo "How many kg of Sugar do you want?"
         read q
-        price=$(expr "$q" \* 130)
+        price=$((q * 130))
         name="Sugar x $q kg"
 
     elif ((choice == 4))
     then
         echo "How many kg of Salt do you want?"
         read q
-        price=$(expr "$q" \* 45)
+        price=$((q * 45))
         name="Salt x $q kg"
 
     elif ((choice == 5))
     then
         echo "How many kg of Masoor Dal do you want?"
         read q
-        price=$(expr "$q" \* 120)
+        price=$((q * 120))
         name="Masoor Dal x $q kg"
 
     elif ((choice == 6))
     then
         echo "How many kg of Flour (Atta) do you want?"
         read q
-        price=$(expr "$q" \* 60)
+        price=$((q * 60))
         name="Flour (Atta) x $q kg"
 
     elif ((choice == 7))
     then
         echo "How many packs of Tea Leaf (500 g) do you want?"
         read q
-        price=$(expr "$q" \* 250)
+        price=$((q * 250))
         name="Tea Leaf x $q pack"
 
     elif ((choice == 8))
     then
         echo "How many packs of Milk Powder (500 g) do you want?"
         read q
-        price=$(expr "$q" \* 450)
+        price=$((q * 450))
         name="Milk Powder x $q pack"
 
     elif ((choice == 9))
     then
         echo "How many pieces of Bath Soap do you want?"
         read q
-        price=$(expr "$q" \* 45)
+        price=$((q * 45))
         name="Bath Soap x $q piece"
 
     elif ((choice == 10))
     then
         echo "How many packs of Biscuits do you want?"
         read q
-        price=$(expr "$q" \* 30)
+        price=$((q * 30))
         name="Biscuits x $q pack"
 
     else
@@ -238,7 +234,7 @@ do
 
     if [ -n "$name" ]
     then
-        total=$(expr "$total" + "$price")
+        total=$((total + price))
         receipt="$receipt\n$name ........ $price Taka"
         echo " "
         echo "Added to cart: $name = $price Taka"
@@ -271,28 +267,19 @@ Your total bill is: 270 Taka
 
 ## 📸 Project Screenshots
 
-The following screenshots are from the Bash source code in the VS Code editor. They show the product list, selection prompts, item calculations, bill update logic, and receipt-generation code.
+The following screenshots are from an actual run of the program in the terminal.
 
-### 1. Source Code — Main Program and Menu
+### 1. Welcome Screen and Grocery Item List
 
-![Source code: main program and menu]![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-1.png?raw=true)
+![Welcome screen and item list](screenshots/01-menu.png)
 
-### 2. Source Code — Product Selection and Price Calculation (Items 1–5)
+### 2. Selecting Items and Entering Quantities
 
-![Source code: items 1 to 5]![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-2.png?raw=true)
-### 3. Source Code — Product Selection and Price Calculation (Items 6–10)
+![Adding items to the cart](screenshots/02-shopping.png)
 
-![Source code: items 6 to 10] ![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-3.png?raw=true)
+### 3. Final Receipt and Total Bill
 
-### 4. Updated Bill and Final Receipt — Source Code
-
-![Source code: updated bill and final receipt logic]![image alt]([screenshots/source-code-4.png](https://github.com/SAYEM162/General-Store-System/blob/main/source-code-4.png?raw=true)
-
-### 5. Grocery Item List — Source Code
-
-![Source code: grocery item list]![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/grocery-item-list-code.png?raw=true)
-
-> **Screenshot note:** These uploaded images show the program code, including the menu and receipt logic. Add separate terminal screenshots of an actual run if your report requires proof of the displayed grocery list, quantity input, updated bill, and final receipt.
+![Final receipt and total bill](screenshots/03-receipt.png)
 
 ## 🎓 Learning Outcomes
 
@@ -303,7 +290,7 @@ Through this project, I gained practical knowledge of:
 - `echo` and `read` commands.
 - `if-elif-else` conditional statements.
 - `while` loops.
-- Arithmetic calculations using `expr`.
+- Arithmetic calculations using arithmetic expansion `$(( ))`.
 - String handling and receipt generation.
 - Command-line program development.
 
