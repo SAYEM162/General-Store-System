@@ -1,9 +1,9 @@
-# 🛒 My General Store Billing System Using Bash Shell Scripting
+# 🛒 My General Store System
 
 
 ## 📌 Project Overview
 
-**My General Store Billing System** is a command-line application developed using UNIX Bash Shell Scripting. Customers can select grocery products, enter quantities, and receive an automatically calculated bill and shopping receipt in Bangladeshi Taka (BDT).
+**My General Store System** is a command-line application developed using UNIX Bash Shell Scripting. Customers can select grocery products, enter quantities, and receive an automatically calculated bill and shopping receipt in Bangladeshi Taka (BDT).
 
 ## 📑 Table of Contents
 
@@ -23,7 +23,7 @@
 
 ## 📖 Abstract
 
-This project is a simple General Store Billing System developed using UNIX Bash Shell Scripting. It allows customers to select grocery items from a predefined list and enter the required quantities. The system calculates individual item prices and the total bill, then generates a receipt showing the purchased items and total amount payable.
+This project is a simple General Store System developed using UNIX Bash Shell Scripting. It allows customers to select grocery items from a predefined list and enter the required quantities. The system calculates individual item prices and the total bill, then generates a receipt showing the purchased items and total amount payable.
 
 ## 📚 Introduction
 
