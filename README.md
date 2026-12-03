@@ -271,11 +271,11 @@ The following screenshots are from an actual run of the program in the terminal.
 
 ### 1. Welcome Screen and Grocery Item List
 
-![Welcome screen and item list][image alt](https://github.com/SAYEM162/General-Store-System/blob/main/01-menu.png?raw=true)
+![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/01-menu.png?raw=true)
 
 ### 2. Selecting Items and Entering Quantities
 
-![Adding items to the cart][image alt]([screenshots/02-shopping.png](https://github.com/SAYEM162/General-Store-System/blob/9e6d556f15b55b814a8986c1d7d816b312093445/01-menu.png))
+![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/02-shopping.png?raw=true)
 
 ### 3. Final Receipt and Total Bill
 
