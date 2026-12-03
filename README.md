@@ -275,7 +275,7 @@ The following screenshots are from an actual run of the program in the terminal.
 
 ### 2. Selecting Items and Entering Quantities
 
-![Adding items to the cart][image alet!]([screenshots/02-shopping.png](https://github.com/SAYEM162/General-Store-System/blob/9e6d556f15b55b814a8986c1d7d816b312093445/01-menu.png))
+![Adding items to the cart][image alt]([screenshots/02-shopping.png](https://github.com/SAYEM162/General-Store-System/blob/9e6d556f15b55b814a8986c1d7d816b312093445/01-menu.png))
 
 ### 3. Final Receipt and Total Bill
 
