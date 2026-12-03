@@ -279,7 +279,7 @@ The following screenshots are from an actual run of the program in the terminal.
 
 ### 3. Final Receipt and Total Bill
 
-![Final receipt and total bill](screenshots/03-receipt.png)
+![image alt](https://github.com/SAYEM162/General-Store-System/blob/main/03-receipt.png?raw=true)
 
 ## 🎓 Learning Outcomes
 
