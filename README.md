@@ -271,7 +271,7 @@ The following screenshots are from an actual run of the program in the terminal.
 
 ### 1. Welcome Screen and Grocery Item List
 
-![Welcome screen and item list](screenshots/01-menu.png)
+![Welcome screen and item list][image alt](https://github.com/SAYEM162/General-Store-System/blob/main/01-menu.png?raw=true)
 
 ### 2. Selecting Items and Entering Quantities
 
